@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ramirezyasociados.example/sitemap.xml
+Sitemap: https://mgnsoftware.github.io/AsesorJuridico/sitemap.xml
